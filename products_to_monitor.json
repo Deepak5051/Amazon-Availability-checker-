@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "name": "Echo Dot (5th Gen)",
+      "url": "https://www.amazon.com/dp/B09B8V1LZ3",
+      "target_price": 50.0,
+      "notify_when_available": true
+    },
+    {
+      "name": "Kindle Paperwhite",
+      "url": "https://www.amazon.com/dp/B08KTZ8249",
+      "target_price": 100.0,
+      "notify_when_available": true
+    },
+    {
+      "name": "AirPods Pro",
+      "url": "https://www.amazon.com/dp/B0CHWRXH8B",
+      "target_price": 200.0,
+      "notify_when_available": true
+    }
+  ]
+}
